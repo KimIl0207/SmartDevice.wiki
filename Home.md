@@ -7,7 +7,7 @@
 + [4주차‐블루투스 통신을 이용한 RGB LED 점등][4]
 + [5주차-웹 서버를 이용한 실습][5]
 + [7주차‐웹 서버 구축 및 포트 포워딩][6]
-
++ [8주차‐웹서버 외부 접속 및 온습도 측정 모듈 실습][7]
 
 
 
@@ -18,3 +18,4 @@
 [4]: https://github.com/KimIl0207/SmartDevice/wiki/4%EC%A3%BC%EC%B0%A8%E2%80%90%EB%B8%94%EB%A3%A8%ED%88%AC%EC%8A%A4-%ED%86%B5%EC%8B%A0%EC%9D%84-%EC%9D%B4%EC%9A%A9%ED%95%9C-RGB-LED-%EC%A0%90%EB%93%B1
 [5]: https://github.com/KimIl0207/SmartDevice/wiki/5%EC%A3%BC%EC%B0%A8-%E2%80%90-%EC%9B%B9-%EC%84%9C%EB%B2%84%EB%A5%BC-%EC%9D%B4%EC%9A%A9%ED%95%9C-%EC%8B%A4%EC%8A%B5
 [6]: https://github.com/KimIl0207/SmartDevice/wiki/7%EC%A3%BC%EC%B0%A8%E2%80%90%EC%9B%B9-%EC%84%9C%EB%B2%84-%EA%B5%AC%EC%B6%95-%EB%B0%8F-%ED%8F%AC%ED%8A%B8-%ED%8F%AC%EC%9B%8C%EB%94%A9
+[7]: https://github.com/KimIl0207/SmartDevice/wiki/8%EC%A3%BC%EC%B0%A8%E2%80%90%EC%9B%B9%EC%84%9C%EB%B2%84-%EC%99%B8%EB%B6%80-%EC%A0%91%EC%86%8D-%EB%B0%8F-%EC%98%A8%EC%8A%B5%EB%8F%84-%EC%B8%A1%EC%A0%95-%EB%AA%A8%EB%93%88-%EC%8B%A4%EC%8A%B5
