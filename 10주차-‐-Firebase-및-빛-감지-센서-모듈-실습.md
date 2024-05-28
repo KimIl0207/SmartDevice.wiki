@@ -243,8 +243,8 @@ https://github.com/KimIl0207/SmartDevice/assets/163235003/abdc09c8-0570-4599-9e9
 > > #include "addons/RTDBHelper.h"
 >>
 > > // Firebase 설정
-> > #define FIREBASE_HOST "your_firebase_host"  //"https://esp32-light-sensor-49d0d-default-rtdb.firebaseio.com/"
-> > #define FIREBASE_AUTH "your_firebase_auth"  //"AIzaSyDpwhvYS26vq2UowbTusA502vJucotAPMI"
+> > #define FIREBASE_HOST "your_firebase_host"
+> > #define FIREBASE_AUTH "your_firebase_auth"
 > > #define WIFI_SSID "your_wifi_ssid"
 > > #define WIFI_PASSWORD "your_wifi_password"
 >>
